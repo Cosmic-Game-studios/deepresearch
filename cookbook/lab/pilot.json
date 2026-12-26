@@ -1,0 +1,98 @@
+{
+  "name": "Open the Door",
+  "status": "Proposed proxy defaults. No Grok training run.",
+  "mix": {
+    "general": [
+      42,
+      20
+    ],
+    "repo": [
+      25,
+      25
+    ],
+    "quantitative": [
+      13,
+      12
+    ],
+    "histories": [
+      8,
+      22
+    ],
+    "spatial": [
+      7,
+      15
+    ],
+    "procedures": [
+      5,
+      6
+    ]
+  },
+  "mix_units": [
+    "base_input_percent",
+    "continuation_input_percent"
+  ],
+  "jobs": {
+    "repair": [
+      30,
+      3000
+    ],
+    "features": [
+      20,
+      2000
+    ],
+    "spatial": [
+      20,
+      2000
+    ],
+    "quantitative": [
+      15,
+      1500
+    ],
+    "revision_or_general": [
+      15,
+      1500
+    ]
+  },
+  "jobs_units": [
+    "sft_target_percent",
+    "rl_starts"
+  ],
+  "sft_verified_target_tokens": 20000000,
+  "starts_per_update": 40,
+  "samples": 8,
+  "generated_tokens_max": 16000,
+  "tool_calls_max": 32,
+  "seconds_max": 900,
+  "dev_interval": 25,
+  "finalist_seeds": 3,
+  "pilot_spend_pct": {
+    "verification": 15,
+    "followup": 20,
+    "self_play": 15,
+    "router": 15,
+    "mixture": 20,
+    "validation": 15
+  },
+  "prices": {
+    "label": "Grok 4.7 real-time standard context USD / million tokens, 2026-12-26",
+    "fresh": 2,
+    "cached": 0.5,
+    "output": 6
+  },
+  "plan_scenarios": {
+    "jobs_per_week": [
+      10,
+      40
+    ],
+    "cost_per_completion_usd": [
+      0.08,
+      0.16
+    ]
+  },
+  "power": {
+    "discordance": 0.2,
+    "effect": 0.04,
+    "cluster_size": 4,
+    "icc": 0.1
+  }
+}

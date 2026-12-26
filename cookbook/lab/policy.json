@@ -1,0 +1,69 @@
+{
+  "rigs": [
+    "center",
+    "fixed_45cm",
+    "frozen",
+    "edge_origin",
+    "parent_pivot"
+  ],
+  "passing_poses": [
+    6,
+    12,
+    6,
+    24,
+    24
+  ],
+  "test_rigs": [
+    0,
+    0,
+    0,
+    1,
+    1
+  ],
+  "passing_doors": {
+    "center": 0,
+    "fixed_45cm": 2,
+    "frozen": 0,
+    "edge_origin": 6,
+    "parent_pivot": 6
+  },
+  "seeds": 128,
+  "steps": 64,
+  "batch": 8,
+  "learning_rate": 0.2,
+  "contract": {
+    "closed": {
+      "rewards": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "mean": 0.4,
+      "sd": 0.0
+    },
+    "only_90cm": {
+      "rewards": [
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "mean": 0.5951527688602329,
+      "sd": 0.02991963053686405
+    },
+    "two_widths": {
+      "rewards": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "mean": 0.8523036809666983,
+      "sd": 0.00964991111534778
+    }
+  }
+}
